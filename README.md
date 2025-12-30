@@ -69,10 +69,10 @@ Antes da modelagem, foi realizada uma análise visual para entender as correlaç
 * **Distribuição de Renda:** Uso de Boxplots para detectar outliers na Renda Anual.
 * **Matriz de Correlação:** Validação de multicolinearidade entre as variáveis numéricas.
 
-| Visão Geral | Análise de Crédito |
+| Volume de Inadimplência | Distribuição de Renda |
 | :---: | :---: |
 | <img src="Images/05-volume-inadimplencia.png" width="400"> | <img src="Images/06-renda-credito.png" width="400"> |
-| **Perfil do Cliente** |
+| **Matriz de Correlação** |
 | <img src="Images/07-matriz-correlacao.png" width="400"> |
 
 
@@ -110,4 +110,5 @@ O resultado final (dataset com as predições) foi exportado para o Power BI par
 * Foco em Análise de Dados e Business Intelligence
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erickmichelandrade/)
+
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erick.machado0600@gmail.com)
